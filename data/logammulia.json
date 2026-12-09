@@ -7,10 +7,10 @@
       "materialType": "Emas Batangan",
       "weight": 1,
       "weightUnit": "gr",
-      "sellPrice": 2525000,
+      "sellPrice": 2510000,
       "buybackPrice": 2250000,
       "currency": "IDR",
-      "recordedDate": "2026-12-08",
+      "recordedDate": "2026-12-09",
       "lineKey": "",
       "url": "/api/prices/logammulia",
       "displayName": "Logam Mulia",
@@ -19,6 +19,6 @@
     }
   ],
   "count": 1,
-  "timestamp": "2026-12-08T13:11:26.611Z",
+  "timestamp": "2026-12-09T14:48:14.691Z",
   "cached": true
 }
