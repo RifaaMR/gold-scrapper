@@ -10,7 +10,7 @@
       "sellPrice": 2425000,
       "buybackPrice": 2200000,
       "currency": "IDR",
-      "recordedDate": "2026-12-12",
+      "recordedDate": "2026-12-13",
       "lineKey": "",
       "url": "/api/prices/anekalogam",
       "displayName": "Aneka Logam",
@@ -26,7 +26,7 @@
       "sellPrice": 2495000,
       "buybackPrice": 2200000,
       "currency": "IDR",
-      "recordedDate": "2026-12-12",
+      "recordedDate": "2026-12-13",
       "lineKey": "",
       "url": "/api/prices/logammulia",
       "displayName": "Logam Mulia",
@@ -35,6 +35,6 @@
     }
   ],
   "count": 2,
-  "timestamp": "2026-12-12T16:52:46.134Z",
+  "timestamp": "2026-12-13T15:57:09.134Z",
   "cached": true
 }
