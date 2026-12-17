@@ -7,10 +7,10 @@
       "materialType": "Emas Batangan",
       "weight": 1,
       "weightUnit": "gr",
-      "sellPrice": 2414000,
-      "buybackPrice": 2200000,
+      "sellPrice": 2395000,
+      "buybackPrice": 2150000,
       "currency": "IDR",
-      "recordedDate": "2026-12-16",
+      "recordedDate": "2026-12-17",
       "lineKey": "",
       "url": "/api/prices/anekalogam",
       "displayName": "Aneka Logam",
@@ -19,6 +19,6 @@
     }
   ],
   "count": 1,
-  "timestamp": "2026-12-16T13:27:10.961Z",
+  "timestamp": "2026-12-17T08:24:17.296Z",
   "cached": true
 }
