@@ -8,9 +8,9 @@
       "weight": 1,
       "weightUnit": "gr",
       "sellPrice": 2400000,
-      "buybackPrice": 2200000,
+      "buybackPrice": 2150000,
       "currency": "IDR",
-      "recordedDate": "2026-12-21",
+      "recordedDate": "2026-12-22",
       "lineKey": "",
       "url": "/api/prices/anekalogam",
       "displayName": "Aneka Logam",
@@ -19,6 +19,6 @@
     }
   ],
   "count": 1,
-  "timestamp": "2026-12-21T08:50:56.505Z",
+  "timestamp": "2026-12-22T08:51:17.388Z",
   "cached": true
 }
