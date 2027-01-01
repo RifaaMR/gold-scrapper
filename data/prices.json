@@ -10,15 +10,31 @@
       "sellPrice": 2385000,
       "buybackPrice": 2150000,
       "currency": "IDR",
-      "recordedDate": "2026-12-31",
+      "recordedDate": "2027-01-01",
       "lineKey": "",
       "url": "/api/prices/anekalogam",
       "displayName": "Aneka Logam",
       "logo": "",
       "urlHomepage": "https://www.anekalogam.co.id"
+    },
+    {
+      "source": "logammulia",
+      "material": "gold",
+      "materialType": "Emas Batangan",
+      "weight": 1,
+      "weightUnit": "gr",
+      "sellPrice": 2427000,
+      "buybackPrice": 2150000,
+      "currency": "IDR",
+      "recordedDate": "2027-01-01",
+      "lineKey": "",
+      "url": "/api/prices/logammulia",
+      "displayName": "Logam Mulia",
+      "logo": "",
+      "urlHomepage": "https://www.logammulia.com"
     }
   ],
-  "count": 1,
-  "timestamp": "2026-12-31T09:23:04.658Z",
+  "count": 2,
+  "timestamp": "2027-01-01T09:44:14.400Z",
   "cached": true
 }
