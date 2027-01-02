@@ -10,7 +10,7 @@
       "sellPrice": 2427000,
       "buybackPrice": 2150000,
       "currency": "IDR",
-      "recordedDate": "2027-01-01",
+      "recordedDate": "2027-01-02",
       "lineKey": "",
       "url": "/api/prices/logammulia",
       "displayName": "Logam Mulia",
@@ -19,6 +19,6 @@
     }
   ],
   "count": 1,
-  "timestamp": "2027-01-01T09:44:14.293Z",
+  "timestamp": "2027-01-02T09:06:47.447Z",
   "cached": true
 }
